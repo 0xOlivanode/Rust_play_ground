@@ -34,7 +34,7 @@ println!("g is: {g}");
 
 //  constant 
 
-const Jesus: u32 = 1000;
+const Jesus: &str = "LORD";
 println!("Jesus is: {Jesus}");
 }
 
